@@ -1,0 +1,12 @@
+requests
+Pillow
+flask
+flask-cors
+python-dotenv
+tensorflow
+numpy
+pymongo
+tinydb
+scikit-image
+scipy
+opencv-python

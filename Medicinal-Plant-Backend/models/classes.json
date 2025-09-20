@@ -1,0 +1,564 @@
+{
+  "0": {
+    "scientific_name": "Abelmoschus sagittifolius",
+    "local_name": "Wild Okra",
+    "real_name": "Arrow-leaf Okra",
+    "common_names": ["Wild Okra", "Arrow-leaf Okra", "Pointed Okra"],
+    "features": [
+      {"name": "Anti-inflammatory", "usage_frequency": "high", "description": "Reduces inflammation and swelling"},
+      {"name": "Digestive aid", "usage_frequency": "medium", "description": "Helps with stomach problems and digestion"},
+      {"name": "Wound healing", "usage_frequency": "medium", "description": "Accelerates healing of cuts and wounds"}
+    ],
+    "most_used_medicine": "Anti-inflammatory treatment"
+  },
+  "1": {
+    "scientific_name": "Abrus precatorius",
+    "local_name": "Rosary Pea",
+    "real_name": "Jequirity Bean",
+    "common_names": ["Rosary Pea", "Jequirity Bean", "Crab's Eye", "Prayer Beads"],
+    "features": [
+      {"name": "Cough remedy", "usage_frequency": "high", "description": "Traditional treatment for persistent cough"},
+      {"name": "Skin conditions", "usage_frequency": "medium", "description": "Treats various skin ailments and rashes"},
+      {"name": "Eye infections", "usage_frequency": "low", "description": "Used carefully for eye-related issues"}
+    ],
+    "most_used_medicine": "Cough and respiratory treatment"
+  },
+  "2": {
+    "scientific_name": "Abutilon indicum",
+    "local_name": "Indian Mallow",
+    "real_name": "Country Mallow",
+    "common_names": ["Indian Mallow", "Country Mallow", "Velvet Leaf", "Atibala"],
+    "features": [
+      {"name": "Fever reducer", "usage_frequency": "high", "description": "Effective in reducing body temperature"},
+      {"name": "Anti-inflammatory", "usage_frequency": "high", "description": "Reduces inflammation throughout the body"},
+      {"name": "Respiratory ailments", "usage_frequency": "medium", "description": "Helps with breathing problems and lung issues"}
+    ],
+    "most_used_medicine": "Fever and inflammation treatment"
+  },
+  "3": {
+    "scientific_name": "Acanthus integrifolius",
+    "local_name": "Whole-leaf Acanthus",
+    "real_name": "Entire-leaf Acanthus",
+    "common_names": ["Whole-leaf Acanthus", "Entire-leaf Acanthus", "Smooth Acanthus"],
+    "features": [
+      {"name": "Wound healing", "usage_frequency": "high", "description": "Excellent for healing cuts, wounds, and injuries"},
+      {"name": "Anti-bacterial", "usage_frequency": "medium", "description": "Fights bacterial infections"},
+      {"name": "Pain relief", "usage_frequency": "medium", "description": "Provides relief from various types of pain"}
+    ],
+    "most_used_medicine": "Wound healing and first aid"
+  },
+  "4": {
+    "scientific_name": "Acorus tatarinowii",
+    "local_name": "Grass-leaf Sweet Flag",
+    "real_name": "Shi Chang Pu",
+    "common_names": ["Grass-leaf Sweet Flag", "Shi Chang Pu", "Narrow-leaf Calamus"],
+    "features": [
+      {"name": "Digestive disorders", "usage_frequency": "high", "description": "Treats stomach problems and improves digestion"},
+      {"name": "Mental clarity", "usage_frequency": "medium", "description": "Enhances cognitive function and memory"},
+      {"name": "Respiratory issues", "usage_frequency": "low", "description": "Helps with breathing and lung problems"}
+    ],
+    "most_used_medicine": "Digestive and cognitive enhancement"
+  },
+  "5": {
+    "scientific_name": "Agave americana",
+    "local_name": "Century Plant",
+    "real_name": "American Agave",
+    "common_names": ["Century Plant", "American Agave", "Blue Agave", "Maguey"],
+    "features": [
+      {"name": "Wound healing", "usage_frequency": "high", "description": "Excellent for treating cuts and wounds"},
+      {"name": "Anti-inflammatory", "usage_frequency": "medium", "description": "Reduces swelling and inflammation"},
+      {"name": "Digestive aid", "usage_frequency": "low", "description": "Helps with stomach problems"}
+    ],
+    "most_used_medicine": "Wound healing and skin treatment"
+  },
+  "6": {
+    "scientific_name": "Ageratum conyzoides",
+    "local_name": "Billygoat Weed",
+    "real_name": "Goatweed",
+    "common_names": ["Billygoat Weed", "Goatweed", "Whiteweed", "Chick Weed"],
+    "features": [
+      {"name": "Wound healing", "usage_frequency": "high", "description": "Fast healing of cuts and injuries"},
+      {"name": "Anti-bacterial", "usage_frequency": "high", "description": "Prevents and treats bacterial infections"},
+      {"name": "Pain relief", "usage_frequency": "medium", "description": "Natural pain reliever"}
+    ],
+    "most_used_medicine": "Wound care and infection prevention"
+  },
+  "7": {
+    "scientific_name": "Allium ramosum",
+    "local_name": "Fragrant-flowered Garlic",
+    "real_name": "Chinese Chives",
+    "common_names": ["Fragrant-flowered Garlic", "Chinese Chives", "Garlic Chives", "Oriental Garlic"],
+    "features": [
+      {"name": "Digestive aid", "usage_frequency": "high", "description": "Improves digestion and stomach health"},
+      {"name": "Anti-bacterial", "usage_frequency": "medium", "description": "Natural antibiotic properties"},
+      {"name": "Blood circulation", "usage_frequency": "medium", "description": "Improves blood flow and circulation"}
+    ],
+    "most_used_medicine": "Digestive health and circulation"
+  },
+  "8": {
+    "scientific_name": "Alocasia macrorrhizos",
+    "local_name": "Giant Taro",
+    "real_name": "Elephant Ear Taro",
+    "common_names": ["Giant Taro", "Elephant Ear Taro", "Upright Elephant Ear", "Ape"],
+    "features": [
+      {"name": "Anti-inflammatory", "usage_frequency": "medium", "description": "Reduces inflammation and swelling"},
+      {"name": "Digestive disorders", "usage_frequency": "high", "description": "Treats stomach and digestive problems"},
+      {"name": "Skin conditions", "usage_frequency": "medium", "description": "Helps with various skin ailments"}
+    ],
+    "most_used_medicine": "Digestive treatment and stomach care"
+  },
+  "9": {
+    "scientific_name": "Aloe vera",
+    "local_name": "Aloe Vera",
+    "real_name": "True Aloe",
+    "common_names": ["Aloe Vera", "True Aloe", "Medicinal Aloe", "Barbados Aloe"],
+    "description": {
+      "appearance": "Succulent plant with thick, fleshy leaves arranged in rosettes. Leaves are green to grey-green, with serrated margins and white spots on young plants.",
+      "habitat": "Native to Arabian Peninsula, now cultivated worldwide in tropical and subtropical regions. Thrives in arid climates and well-drained soils.",
+      "plant_parts_used": ["Leaf gel", "Leaf latex", "Whole leaf"],
+      "active_compounds": ["Aloin", "Acemannan", "Anthraquinones", "Vitamins A, C, E", "Amino acids", "Enzymes"]
+    },
+    "features": [
+      {"name": "Skin healing", "usage_frequency": "very_high", "description": "Most popular for skin care and healing"},
+      {"name": "Burns treatment", "usage_frequency": "very_high", "description": "Excellent for treating burns and sunburn"},
+      {"name": "Digestive aid", "usage_frequency": "high", "description": "Soothes digestive tract"},
+      {"name": "Anti-inflammatory", "usage_frequency": "high", "description": "Reduces inflammation naturally"}
+    ],
+    "traditional_systems": {
+      "ayurveda": {
+        "name": "Kumari",
+        "uses": ["Skin disorders", "Digestive problems", "Liver detox"],
+        "properties": "Cooling, bitter, sweet post-digestive effect"
+      },
+      "unani": {
+        "name": "Sibr",
+        "uses": ["Wound healing", "Constipation", "Liver disorders"],
+        "properties": "Cold and dry temperament"
+      },
+      "tcm": {
+        "name": "Lu Hui",
+        "uses": ["Heat clearing", "Liver fire", "Constipation"],
+        "properties": "Cold, bitter"
+      },
+      "siddha": {
+        "name": "Katralai",
+        "uses": ["Skin diseases", "Digestive disorders", "Eye problems"],
+        "properties": "Cooling and healing"
+      }
+    },
+    "preparation_methods": [
+      {
+        "method": "Fresh gel application",
+        "preparation": "Cut leaf, extract clear gel, apply directly to skin",
+        "dosage": "Apply 2-3 times daily as needed",
+        "uses": ["Burns", "Cuts", "Skin irritation"]
+      },
+      {
+        "method": "Aloe juice",
+        "preparation": "Blend inner gel with water, strain",
+        "dosage": "30-60ml twice daily before meals",
+        "uses": ["Digestive issues", "Detoxification"]
+      },
+      {
+        "method": "Aloe powder",
+        "preparation": "Dried and powdered leaf",
+        "dosage": "0.5-1g with water",
+        "uses": ["Constipation", "Liver support"]
+      }
+    ],
+    "safety_info": {
+      "side_effects": ["Skin irritation in sensitive individuals", "Diarrhea if consumed in excess", "Electrolyte imbalance with prolonged use"],
+      "contraindications": ["Pregnancy", "Breastfeeding", "Intestinal obstruction", "Kidney disease"],
+      "warnings": ["Do not use latex internally", "Patch test before topical use", "Consult doctor for internal use"],
+      "toxicity_level": "Low for topical use, Moderate for internal use"
+    },
+    "geographical_distribution": {
+      "native_regions": ["Arabian Peninsula", "North Africa"],
+      "cultivated_regions": ["Mediterranean", "India", "Mexico", "Caribbean", "Southern USA", "Australia"],
+      "climate_zones": ["Arid", "Semi-arid", "Tropical", "Subtropical"],
+      "altitude_range": "0-1500m above sea level"
+    },
+    "most_used_medicine": "Skin care and burn treatment"
+  },
+  "10": {
+    "scientific_name": "Alpinia officinarum",
+    "local_name": "Lesser Galangal",
+    "real_name": "Chinese Ginger",
+    "common_names": ["Lesser Galangal", "Chinese Ginger", "Galanga", "Catarrh Root"],
+    "features": [
+      {"name": "Digestive aid", "usage_frequency": "very_high", "description": "Excellent for stomach problems and nausea"},
+      {"name": "Anti-inflammatory", "usage_frequency": "high", "description": "Reduces inflammation and pain"},
+      {"name": "Respiratory ailments", "usage_frequency": "medium", "description": "Helps with cough and breathing issues"}
+    ],
+    "most_used_medicine": "Digestive health and nausea relief"
+  },
+  "11": {
+    "scientific_name": "Amomum longiligulare",
+    "local_name": "Long-ligule Cardamom",
+    "real_name": "Wild Cardamom",
+    "common_names": ["Long-ligule Cardamom", "Wild Cardamom", "Forest Cardamom"],
+    "features": [
+      {"name": "Digestive disorders", "usage_frequency": "high", "description": "Treats stomach and digestive problems"},
+      {"name": "Respiratory issues", "usage_frequency": "medium", "description": "Helps with breathing and lung problems"},
+      {"name": "Anti-bacterial", "usage_frequency": "medium", "description": "Natural antibiotic properties"}
+    ],
+    "most_used_medicine": "Digestive treatment and stomach care"
+  },
+  "12": {
+    "scientific_name": "Ampelopsis cantoniensis",
+    "local_name": "Guangzhou Peppervine",
+    "real_name": "Canton Ampelopsis",
+    "common_names": ["Guangzhou Peppervine", "Canton Ampelopsis", "Chinese Peppervine"],
+    "features": [
+      {"name": "Anti-inflammatory", "usage_frequency": "high", "description": "Reduces inflammation and swelling"},
+      {"name": "Fever reducer", "usage_frequency": "high", "description": "Effective in lowering body temperature"},
+      {"name": "Pain relief", "usage_frequency": "medium", "description": "Natural pain management"}
+    ],
+    "most_used_medicine": "Fever reduction and inflammation control"
+  },
+  "13": {
+    "scientific_name": "Andrographis paniculata",
+    "local_name": "King of Bitters",
+    "real_name": "Green Chiretta",
+    "common_names": ["King of Bitters", "Green Chiretta", "Kalmegh", "Indian Echinacea"],
+    "description": {
+      "appearance": "Annual herb, 30-110cm tall with square stems. Leaves are lance-shaped, dark green, and extremely bitter. Small white flowers with purple spots.",
+      "habitat": "Native to India and Sri Lanka. Grows in plains, hillsides, and cultivated areas. Prefers moist, shaded locations.",
+      "plant_parts_used": ["Whole plant", "Leaves", "Stems", "Roots"],
+      "active_compounds": ["Andrographolide", "Neoandrographolide", "Dehydroandrographolide", "Flavonoids", "Diterpenes"]
+    },
+    "features": [
+      {"name": "Immune booster", "usage_frequency": "very_high", "description": "Powerful immune system enhancer"},
+      {"name": "Fever reducer", "usage_frequency": "very_high", "description": "Highly effective for reducing fever"},
+      {"name": "Liver protection", "usage_frequency": "high", "description": "Protects and detoxifies liver"},
+      {"name": "Anti-viral", "usage_frequency": "high", "description": "Fights viral infections naturally"}
+    ],
+    "traditional_systems": {
+      "ayurveda": {
+        "name": "Kalmegh",
+        "uses": ["Fever", "Liver disorders", "Digestive problems", "Respiratory infections"],
+        "properties": "Bitter, cooling, light, dry"
+      },
+      "unani": {
+        "name": "Qasabuzzarirah",
+        "uses": ["Fever", "Liver complaints", "Malaria", "Dysentery"],
+        "properties": "Cold and dry temperament"
+      },
+      "tcm": {
+        "name": "Chuan Xin Lian",
+        "uses": ["Heat clearing", "Detoxification", "Dysentery", "Sore throat"],
+        "properties": "Very cold, very bitter"
+      },
+      "siddha": {
+        "name": "Nilavembu",
+        "uses": ["Fever", "Liver problems", "Skin diseases", "Diabetes"],
+        "properties": "Bitter, cooling"
+      }
+    },
+    "preparation_methods": [
+      {
+        "method": "Decoction",
+        "preparation": "Boil 5-10g dried herb in 200ml water for 10 minutes",
+        "dosage": "50-100ml twice daily",
+        "uses": ["Fever", "Infections", "Liver support"]
+      },
+      {
+        "method": "Powder",
+        "preparation": "Dried and powdered whole plant",
+        "dosage": "1-3g with honey or water",
+        "uses": ["Immune support", "Digestive issues"]
+      },
+      {
+        "method": "Fresh juice",
+        "preparation": "Extract juice from fresh leaves",
+        "dosage": "5-10ml with water",
+        "uses": ["Acute fever", "Skin problems"]
+      }
+    ],
+    "safety_info": {
+      "side_effects": ["Nausea", "Vomiting", "Diarrhea", "Headache", "Fatigue"],
+      "contraindications": ["Pregnancy", "Breastfeeding", "Autoimmune diseases", "Fertility issues"],
+      "warnings": ["Very bitter taste", "May cause gastric irritation", "Avoid long-term use"],
+      "toxicity_level": "Low to moderate"
+    },
+    "geographical_distribution": {
+      "native_regions": ["India", "Sri Lanka"],
+      "cultivated_regions": ["Southeast Asia", "China", "Thailand", "Malaysia", "Indonesia"],
+      "climate_zones": ["Tropical", "Subtropical"],
+      "altitude_range": "0-700m above sea level"
+    },
+    "most_used_medicine": "Immune support and fever treatment"
+  },
+  "14": {
+    "scientific_name": "Angelica dahurica",
+    "local_name": "Dahurian Angelica",
+    "real_name": "Fragrant Angelica",
+    "common_names": ["Dahurian Angelica", "Fragrant Angelica", "Bai Zhi", "Chinese Angelica"],
+    "features": [
+      {"name": "Pain relief", "usage_frequency": "high", "description": "Effective for headaches and body pain"},
+      {"name": "Anti-inflammatory", "usage_frequency": "medium", "description": "Reduces inflammation and swelling"},
+      {"name": "Respiratory ailments", "usage_frequency": "medium", "description": "Helps with sinus and breathing problems"}
+    ],
+    "most_used_medicine": "Headache and pain relief"
+  },
+  "15": {
+    "scientific_name": "Ardisia sylvestris",
+    "local_name": "Forest Ardisia",
+    "real_name": "Wild Ardisia",
+    "common_names": ["Forest Ardisia", "Wild Ardisia", "Mountain Ardisia"],
+    "features": [
+      {"name": "Anti-bacterial", "usage_frequency": "high", "description": "Strong antibacterial properties"},
+      {"name": "Wound healing", "usage_frequency": "medium", "description": "Promotes healing of cuts and wounds"},
+      {"name": "Digestive aid", "usage_frequency": "medium", "description": "Helps with stomach problems"}
+    ],
+    "most_used_medicine": "Infection prevention and wound care"
+  },
+  "16": {
+    "scientific_name": "Artemisia vulgaris",
+    "local_name": "Common Mugwort",
+    "real_name": "Mugwort",
+    "common_names": ["Common Mugwort", "Mugwort", "Wild Wormwood", "Felon Herb"],
+    "features": [
+      {"name": "Digestive disorders", "usage_frequency": "high", "description": "Treats stomach and digestive problems"},
+      {"name": "Menstrual issues", "usage_frequency": "very_high", "description": "Traditional remedy for women's health"},
+      {"name": "Anti-inflammatory", "usage_frequency": "medium", "description": "Reduces inflammation naturally"}
+    ],
+    "most_used_medicine": "Women's health and menstrual support"
+  },
+  "17": {
+    "scientific_name": "Artocarpus altilis",
+    "local_name": "Breadfruit",
+    "real_name": "Breadfruit Tree",
+    "common_names": ["Breadfruit", "Breadfruit Tree", "Ulu", "Pana"],
+    "features": [
+      {"name": "Skin conditions", "usage_frequency": "high", "description": "Treats various skin problems and rashes"},
+      {"name": "Digestive aid", "usage_frequency": "medium", "description": "Helps with stomach and digestive issues"},
+      {"name": "Anti-inflammatory", "usage_frequency": "medium", "description": "Natural anti-inflammatory properties"}
+    ],
+    "most_used_medicine": "Skin treatment and dermatological care"
+  },
+  "18": {
+    "scientific_name": "Artocarpus heterophyllus",
+    "local_name": "Jackfruit",
+    "real_name": "Jackfruit Tree",
+    "common_names": ["Jackfruit", "Jackfruit Tree", "Jack Tree", "Nangka"],
+    "features": [
+      {"name": "Digestive aid", "usage_frequency": "high", "description": "Excellent for digestive health"},
+      {"name": "Anti-bacterial", "usage_frequency": "medium", "description": "Natural antibiotic properties"},
+      {"name": "Wound healing", "usage_frequency": "medium", "description": "Promotes healing of injuries"}
+    ],
+    "most_used_medicine": "Digestive health and stomach care"
+  },
+  "19": {
+    "scientific_name": "Artocarpus lakoocha",
+    "local_name": "Monkey Jack",
+    "real_name": "Lakoocha",
+    "common_names": ["Monkey Jack", "Lakoocha", "Monkey Fruit", "Barhar"],
+    "features": [
+      {"name": "Anti-inflammatory", "usage_frequency": "high", "description": "Reduces inflammation and swelling"},
+      {"name": "Digestive disorders", "usage_frequency": "medium", "description": "Treats stomach problems"},
+      {"name": "Skin conditions", "usage_frequency": "medium", "description": "Helps with skin ailments"}
+    ],
+    "most_used_medicine": "Anti-inflammatory treatment"
+  },
+  "20": {
+    "scientific_name": "Asparagus cochinchinensis",
+    "local_name": "Chinese Asparagus",
+    "real_name": "Shiny Asparagus",
+    "common_names": ["Chinese Asparagus", "Shiny Asparagus", "Tian Men Dong"],
+    "features": [
+      {"name": "Respiratory ailments", "usage_frequency": "high", "description": "Excellent for lung and breathing problems"},
+      {"name": "Kidney health", "usage_frequency": "very_high", "description": "Traditional kidney tonic and support"},
+      {"name": "Anti-inflammatory", "usage_frequency": "medium", "description": "Reduces inflammation naturally"}
+    ],
+    "most_used_medicine": "Kidney health and respiratory support"
+  },
+  "21": {
+    "scientific_name": "Asparagus officinalis",
+    "local_name": "Garden Asparagus",
+    "real_name": "Common Asparagus",
+    "common_names": ["Garden Asparagus", "Common Asparagus", "Sparrow Grass"],
+    "features": [
+      {"name": "Diuretic", "usage_frequency": "very_high", "description": "Excellent natural diuretic properties"},
+      {"name": "Kidney health", "usage_frequency": "high", "description": "Supports kidney function and health"},
+      {"name": "Anti-inflammatory", "usage_frequency": "medium", "description": "Natural anti-inflammatory effects"}
+    ],
+    "most_used_medicine": "Diuretic and kidney support"
+  },
+  "22": {
+    "scientific_name": "Averrhoa carambola",
+    "local_name": "Star Fruit",
+    "real_name": "Carambola",
+    "common_names": ["Star Fruit", "Carambola", "Five Corner", "Star Apple"],
+    "features": [
+      {"name": "Digestive aid", "usage_frequency": "high", "description": "Helps with digestion and stomach health"},
+      {"name": "Vitamin C source", "usage_frequency": "very_high", "description": "Rich source of vitamin C and antioxidants"},
+      {"name": "Anti-inflammatory", "usage_frequency": "medium", "description": "Natural anti-inflammatory properties"}
+    ],
+    "most_used_medicine": "Vitamin C supplement and digestive aid"
+  },
+  "23": {
+    "scientific_name": "Baccaurea sp",
+    "local_name": "Rambai",
+    "real_name": "Rambai Fruit",
+    "common_names": ["Rambai", "Rambai Fruit", "Menteng", "Kapundung"],
+    "features": [
+      {"name": "Digestive aid", "usage_frequency": "high", "description": "Excellent for digestive health"},
+      {"name": "Anti-oxidant", "usage_frequency": "very_high", "description": "Rich in antioxidants for overall health"},
+      {"name": "Skin health", "usage_frequency": "medium", "description": "Promotes healthy skin"}
+    ],
+    "most_used_medicine": "Antioxidant supplement and digestive health"
+  },
+  "24": {
+    "scientific_name": "Barleria lupulina",
+    "local_name": "Hop-headed Barleria",
+    "real_name": "Philippine Violet",
+    "common_names": ["Hop-headed Barleria", "Philippine Violet", "Porcupine Flower"],
+    "features": [
+      {"name": "Anti-inflammatory", "usage_frequency": "high", "description": "Strong anti-inflammatory properties"},
+      {"name": "Pain relief", "usage_frequency": "high", "description": "Effective natural pain reliever"},
+      {"name": "Wound healing", "usage_frequency": "medium", "description": "Promotes healing of cuts and wounds"}
+    ],
+    "most_used_medicine": "Pain relief and inflammation control"
+  },
+  "25": {
+    "scientific_name": "Alocasia cucullata",
+    "local_name": "Bengal Arum",
+    "real_name": "Hooded Dwarf Elephant Ear",
+    "common_names": ["Bengal Arum", "Hooded Dwarf Elephant Ear", "Chinese Taro", "Buddha's Hand"],
+    "features": [
+      {"name": "Anti-inflammatory", "usage_frequency": "medium", "description": "Reduces inflammation and swelling"},
+      {"name": "Digestive disorders", "usage_frequency": "high", "description": "Traditional treatment for stomach problems"},
+      {"name": "Respiratory ailments", "usage_frequency": "medium", "description": "Helps with breathing and lung issues"}
+    ],
+    "most_used_medicine": "Digestive treatment and stomach care"
+  },
+  "26": {
+    "scientific_name": "Berchemia lineata",
+    "local_name": "Linear-leaf Supplejack",
+    "real_name": "Narrow-leaf Supplejack",
+    "common_names": ["Linear-leaf Supplejack", "Narrow-leaf Supplejack", "Chinese Supplejack"],
+    "features": [
+      {"name": "Anti-inflammatory", "usage_frequency": "high", "description": "Strong anti-inflammatory effects"},
+      {"name": "Digestive aid", "usage_frequency": "medium", "description": "Helps with digestive problems"},
+      {"name": "Pain relief", "usage_frequency": "medium", "description": "Natural pain management"}
+    ],
+    "most_used_medicine": "Anti-inflammatory treatment"
+  },
+  "27": {
+    "scientific_name": "Bidens pilosa",
+    "local_name": "Blackjack",
+    "real_name": "Hairy Beggarticks",
+    "common_names": ["Blackjack", "Hairy Beggarticks", "Spanish Needle", "Cobbler's Pegs"],
+    "features": [
+      {"name": "Wound healing", "usage_frequency": "very_high", "description": "Excellent for healing cuts and wounds"},
+      {"name": "Anti-inflammatory", "usage_frequency": "high", "description": "Reduces inflammation effectively"},
+      {"name": "Digestive disorders", "usage_frequency": "medium", "description": "Helps with stomach problems"}
+    ],
+    "most_used_medicine": "Wound healing and first aid"
+  },
+  "28": {
+    "scientific_name": "Bischofia trifoliata",
+    "local_name": "Three-leaf Bishop Wood",
+    "real_name": "Bishop Wood",
+    "common_names": ["Three-leaf Bishop Wood", "Bishop Wood", "Toog Tree"],
+    "features": [
+      {"name": "Anti-bacterial", "usage_frequency": "high", "description": "Strong antibacterial properties"},
+      {"name": "Wound healing", "usage_frequency": "medium", "description": "Promotes healing of injuries"},
+      {"name": "Digestive aid", "usage_frequency": "medium", "description": "Helps with stomach health"}
+    ],
+    "most_used_medicine": "Infection prevention and wound care"
+  },
+  "29": {
+    "scientific_name": "Iris domestica",
+    "local_name": "Blackberry Lily",
+    "real_name": "Leopard Lily",
+    "common_names": ["Blackberry Lily", "Leopard Lily", "Belamcanda", "She Gan"],
+    "features": [
+      {"name": "Anti-inflammatory", "usage_frequency": "medium", "description": "Natural anti-inflammatory properties"},
+      {"name": "Respiratory ailments", "usage_frequency": "very_high", "description": "Traditional remedy for throat and lung problems"},
+      {"name": "Digestive disorders", "usage_frequency": "low", "description": "Minor digestive benefits"}
+    ],
+    "most_used_medicine": "Respiratory and throat treatment"
+  },
+  "30": {
+    "scientific_name": "Curcuma longa",
+    "local_name": "Turmeric",
+    "real_name": "Golden Spice",
+    "common_names": ["Turmeric", "Golden Spice", "Haldi", "Indian Saffron"],
+    "description": {
+      "appearance": "Perennial herb with underground rhizomes. Leaves are large, oblong, and bright green. Rhizomes are orange-yellow inside with brown skin.",
+      "habitat": "Native to Southeast Asia. Cultivated in tropical regions worldwide. Requires warm, humid climate and well-drained soil.",
+      "plant_parts_used": ["Rhizome", "Root", "Leaves"],
+      "active_compounds": ["Curcumin", "Demethoxycurcumin", "Bisdemethoxycurcumin", "Turmerone", "Zingiberene", "Essential oils"]
+    },
+    "features": [
+      {"name": "Anti-inflammatory", "usage_frequency": "very_high", "description": "Powerful natural anti-inflammatory agent"},
+      {"name": "Antioxidant", "usage_frequency": "very_high", "description": "Strong antioxidant properties"},
+      {"name": "Wound healing", "usage_frequency": "very_high", "description": "Excellent for healing cuts and wounds"},
+      {"name": "Digestive aid", "usage_frequency": "high", "description": "Improves digestion and reduces bloating"},
+      {"name": "Joint health", "usage_frequency": "high", "description": "Reduces joint pain and stiffness"}
+    ],
+    "traditional_systems": {
+      "ayurveda": {
+        "name": "Haridra",
+        "uses": ["Skin diseases", "Wounds", "Digestive disorders", "Respiratory problems", "Joint pain"],
+        "properties": "Bitter, pungent, heating, light, dry"
+      },
+      "unani": {
+        "name": "Zard Chob",
+        "uses": ["Liver disorders", "Skin problems", "Wounds", "Digestive issues"],
+        "properties": "Hot and dry temperament"
+      },
+      "tcm": {
+        "name": "Jiang Huang",
+        "uses": ["Blood stasis", "Chest pain", "Menstrual disorders", "Trauma"],
+        "properties": "Warm, bitter, pungent"
+      },
+      "siddha": {
+        "name": "Manjal",
+        "uses": ["Skin diseases", "Wounds", "Fever", "Cough", "Diabetes"],
+        "properties": "Bitter, pungent, heating"
+      }
+    },
+    "preparation_methods": [
+      {
+        "method": "Turmeric paste",
+        "preparation": "Mix turmeric powder with water or milk to form paste",
+        "dosage": "Apply topically 2-3 times daily",
+        "uses": ["Wounds", "Skin problems", "Joint pain"]
+      },
+      {
+        "method": "Golden milk",
+        "preparation": "Mix 1 tsp turmeric powder in warm milk with honey",
+        "dosage": "1 cup daily before bed",
+        "uses": ["Immunity", "Inflammation", "Sleep"]
+      },
+      {
+        "method": "Turmeric tea",
+        "preparation": "Boil fresh turmeric root or powder in water for 10 minutes",
+        "dosage": "1-2 cups daily",
+        "uses": ["Digestion", "Inflammation", "Detox"]
+      },
+      {
+        "method": "Capsules",
+        "preparation": "Standardized curcumin extract",
+        "dosage": "500-1000mg daily with food",
+        "uses": ["Chronic inflammation", "Joint health"]
+      }
+    ],
+    "safety_info": {
+      "side_effects": ["Stomach upset", "Increased bleeding risk", "Kidney stones", "Iron deficiency"],
+      "contraindications": ["Gallstones", "Bleeding disorders", "Before surgery", "Diabetes medications"],
+      "warnings": ["May interact with blood thinners", "High doses may cause gastric irritation", "Stains clothing and skin"],
+      "toxicity_level": "Very low"
+    },
+    "geographical_distribution": {
+      "native_regions": ["Southeast Asia", "India"],
+      "cultivated_regions": ["India", "China", "Myanmar", "Nigeria", "Bangladesh", "Thailand", "Peru"],
+      "climate_zones": ["Tropical", "Subtropical"],
+      "altitude_range": "0-1200m above sea level"
+    },
+    "most_used_medicine": "Anti-inflammatory and wound healing"
+  }
+}
